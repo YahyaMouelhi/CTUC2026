@@ -1,4 +1,4 @@
-# CTF Archive & Writeups of CTUC 2026 ( pwn )
+# CTF Archive & Writeups of CTUC 2026 ( pwn ) 
 
 > A collection of CTF writeups, challenge files, and resources from past competitions.
 
